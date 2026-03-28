@@ -17,7 +17,11 @@ A Power BI dashboard to analyze hiring demand, open positions, client distributi
 
 ## 📸 Dashboard Preview
 
-![Dashboard](images/dashboard.png)
+<img width="1436" height="805" alt="Overview_Dashboard" src="https://github.com/user-attachments/assets/a1877bc0-d253-4ab8-9b4a-f560d80288e9" />
+<img width="1419" height="792" alt="Status_Analysis" src="https://github.com/user-attachments/assets/6cefe402-dc55-441b-a831-b334f44e1509" />
+<img width="1413" height="790" alt="Role_Analysis" src="https://github.com/user-attachments/assets/a8af1936-66e1-4e4e-b9b6-066f78c7b8fa" />
+<img width="1409" height="775" alt="JD_Details" src="https://github.com/user-attachments/assets/c1c0124d-d9ce-49b4-bf20-18858979897a" />
+
 
 ## 📌 Key Insights
 
